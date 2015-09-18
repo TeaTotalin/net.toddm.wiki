@@ -27,10 +27,14 @@ Some of the features of the framework include:
 ## Design
 
 #### Drawings
+<a href="https://raw.githubusercontent.com/TeaTotalin/net.toddm/master/Design/Cache_And_Comm_Framework.png">
 ![Cache and Comm Framework design image](https://raw.githubusercontent.com/TeaTotalin/net.toddm/master/Design/Cache_And_Comm_Framework.png)
+</a>
 
 ***
 
+<a href="https://raw.githubusercontent.com/TeaTotalin/net.toddm/master/Design/Request_Lifecycle.png">
 ![Request Lifecycle design image](https://raw.githubusercontent.com/TeaTotalin/net.toddm/master/Design/Request_Lifecycle.png)
+</a>
 
 #### Descriptions
