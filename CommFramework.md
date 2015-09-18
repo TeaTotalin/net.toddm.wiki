@@ -27,7 +27,7 @@ Some of the features of the framework include:
 ## Design
 
 #### Drawings
-![Cache and Comm Framework design image](https://raw.githubusercontent.com/TeaTotalin/net.toddm/master/Design/Cache_And_Comm_Framework.png)
+<img src="https://raw.githubusercontent.com/TeaTotalin/net.toddm/master/Design/Cache_And_Comm_Framework.png" alt="Cache and Comm Framework design image" style="width: 550px;"/>
 
 ***
 
