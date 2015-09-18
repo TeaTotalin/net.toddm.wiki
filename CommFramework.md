@@ -23,3 +23,14 @@ Some of the features of the framework include:
 * GZIP support for both requests and responses
 * Analytics support for anticipating on-the-wire cost, request frequencies, etc.
 * Support canceling requests
+
+## Design
+
+#### Drawings
+![Cache and Comm Framework design image](https://raw.githubusercontent.com/TeaTotalin/net.toddm/master/Design/Cache_And_Comm_Framework.png)
+
+***
+
+![Request Lifecycle design image](https://raw.githubusercontent.com/TeaTotalin/net.toddm/master/Design/Request_Lifecycle.png)
+
+#### Descriptions
