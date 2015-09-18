@@ -38,3 +38,5 @@ Some of the features of the framework include:
 </a>
 
 #### Descriptions
+
+For details API documentation see the <a href="http://teatotalin.github.io/net.toddm/JavaDoc/">JavaDoc</a>.
